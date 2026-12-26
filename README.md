@@ -2,9 +2,9 @@
 
 <img src="src/assets/pocketpal-dark-v2.png" alt="PocketPal AI logo" width="120" />
 
-# PocketPal AI
+# Madhu
 
-**A private AI assistant that runs entirely on your phone.**
+**Madhu - Lakshitha's private AI assistant that runs entirely on his phone.**
 
 Chat with language models, give them a voice, and let them use tools — all on-device. No account, no cloud, no internet required.
 
